@@ -1,0 +1,9 @@
+# MessageReceiver
+# EditedMessageReceiver
+# ChannelPostReceiver
+# EditedChannelPostReceiver
+# CallbackQueryReceiver
+# ChosenInlineResultReceiver
+# InlineQueryReceiver
+# PreCheckoutQueryReceiver
+# ShippingQueryReceiver
