@@ -1,44 +1,47 @@
-BooleanFilter
-DoubleFilter
-FloatFilter
-IntegerFilter
-LongFilter
-NotNullFilter
-StringFilter
-
-AnimationFilter
-AudioFilter
-CallbackQueryFilter
-ChatFilter
-ChosenInlineResultFilter
-ContactFilter
-DocumentFilter
-EncryptedCredentialsFilter
-EncryptedPassportElementArrayFilter
-EncryptedPassportElementFilter
-GameFilter
-IncludeMessageFilter
-InlineQueryFilter
-InvoiceFilter
-LocationFilter
-MaskPositionFilter
-MessageEntityArrayFilter
-MessageEntityFilter
-MessageFilter
-OrderInfoFilter
-PassportDataFilter
-PassportFileArrayFilter
-PassportFileFilter
-PhotoArrayFilter
-PhotoFilter
-PreCheckoutQueryFilter
-ShippingAddressFilter
-ShippingQueryFilter
-StickerFilter
-SuccessfulPaymentFilter
-UserArrayFilter
-UserFilter
-VenueFilter
-VideoFilter
-VideoNoteFilter
-VoiceFilter
+# Telegram 
+Allow to setup filter to method
+* AnimationFilter
+* AudioFilter
+* CallbackQueryFilter
+* ChatFilter
+* ChosenInlineResultFilter
+* ContactFilter
+* DocumentFilter
+* EncryptedCredentialsFilter
+* EncryptedPassportElementArrayFilter
+* EncryptedPassportElementFilter
+* GameFilter
+* IncludeMessageFilter
+* InlineQueryFilter
+* InvoiceFilter
+* LocationFilter
+* MaskPositionFilter
+* MessageEntityArrayFilter
+* MessageEntityFilter
+* MessageFilter
+* OrderInfoFilter
+* PassportDataFilter
+* PassportFileArrayFilter
+* PassportFileFilter
+* PhotoArrayFilter
+* PhotoFilter
+* PreCheckoutQueryFilter
+* ShippingAddressFilter
+* ShippingQueryFilter
+* StickerFilter
+* SuccessfulPaymentFilter
+* UserArrayFilter
+* UserFilter
+* VenueFilter
+* VideoFilter
+* VideoNoteFilter
+* VoiceFilter
+# Primitive
+Part of Telegram filters
+* BooleanFilter
+* DoubleFilter
+* FloatFilter
+* IntegerFilter
+* LongFilter
+* NotNullFilter
+* StringFilter
